@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.log
+articles/
+drafts/
+previews/
+*.tmp
+

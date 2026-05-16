@@ -1,0 +1,4 @@
+display_name: WeChat MP Publisher
+short_description: Create, format, draft, and publish WeChat Official Account articles.
+default_prompt: Create a WeChat Official Account article workflow from my notes, validate it, prepare a draft payload, and only publish after I explicitly confirm.
+
