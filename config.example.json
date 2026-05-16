@@ -1,0 +1,6 @@
+{
+  "wechat": {
+    "appid": "your_wechat_appid",
+    "secret": "your_wechat_appsecret"
+  }
+}

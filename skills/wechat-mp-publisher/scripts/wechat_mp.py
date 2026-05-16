@@ -67,7 +67,14 @@ def config_paths() -> list[Path]:
     paths: list[Path] = []
     if os.environ.get("WECHAT_MP_CONFIG"):
         paths.append(Path(os.environ["WECHAT_MP_CONFIG"]).expanduser())
-    paths.append(Path("wechat-mp-publisher.json"))
+
+    seen: set[Path] = set()
+    for parent in [Path.cwd(), *Path.cwd().parents]:
+        candidate = parent / "wechat-mp-publisher.json"
+        if candidate not in seen:
+            paths.append(candidate)
+            seen.add(candidate)
+
     paths.append(Path.home() / ".config" / "wechat-mp-publisher" / "config.json")
     return paths
 
@@ -501,4 +508,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
-

@@ -4,9 +4,9 @@ __pycache__/
 .venv/
 venv/
 .env
+wechat-mp-publisher.json
 *.log
 articles/
 drafts/
 previews/
 *.tmp
-

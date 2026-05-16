@@ -44,3 +44,4 @@ Or use a local JSON config at `~/.config/wechat-mp-publisher/config.json`:
 
 Never commit credentials.
 
+For project-specific testing, copy `config.example.json` to `wechat-mp-publisher.json` in the repository root and fill in real values. That file is ignored by Git. The helper also discovers `wechat-mp-publisher.json` from the current directory or any parent directory.
